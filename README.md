@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=Hi,%20I'm&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Yashasvi%20Tomar&descAlignY=52&descSize=28" width="100%"/>
 
-<img src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=yashasvitomar18&backgroundColor=0d1117&radius=50" width="140" style="border-radius:50%; border: 3px solid #7F5AF0;" />
+<img src="./assets/coder-avatar.svg" width="240" alt="Developer coding on a laptop" />
 
 <br/>
 
@@ -105,15 +105,13 @@ Building AI-powered and full-stack products, with a growing footprint in open so
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=yashasvitomar18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F5AF0&icon_color=2CB67D&text_color=c9d1d9" width="49%"/>
+<img src="https://github-readme-stats.shion.dev/api?username=yashasvitomar18&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F5AF0&icon_color=2CB67D&text_color=c9d1d9" width="49%"/>
 <img src="https://streak-stats.demolab.com/?user=yashasvitomar18&theme=tokyonight&hide_border=true&background=0D1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=7F5AF0" width="49%"/>
 
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yashasvitomar18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=c9d1d9" width="49%"/>
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashasvitomar18&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=7F5AF0&line=2CB67D&point=ffffff" width="49%"/>
 
-
-
-
+</div>
 
 ## 🚀 Featured Projects
 
@@ -121,7 +119,31 @@ Building AI-powered and full-stack products, with a growing footprint in open so
 <tr>
 <td width="50%" valign="top">
 
+### 📉 [Telecom Customer Churn Prediction](https://github.com/yashasvitomar18/Tele-Customer-Churn_Prediction)
+<a href="https://github.com/yashasvitomar18/Tele-Customer-Churn_Prediction"><img src="https://opengraph.githubassets.com/1/yashasvitomar18/Tele-Customer-Churn_Prediction" width="100%" alt="Telecom Customer Churn Prediction"/></a>
+
+Machine learning project that predicts which telecom customers are likely to churn, so retention can be targeted early.
+
+`Python` `Pandas` `Scikit-Learn`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 [NeuroSense](https://github.com/yashasvitomar18/NeuroSense)
+<a href="https://github.com/yashasvitomar18/NeuroSense"><img src="https://opengraph.githubassets.com/1/yashasvitomar18/NeuroSense" width="100%" alt="NeuroSense"/></a>
+
+NeuroSense project. Short description goes here.
+
+`Python` `Machine Learning`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🎥 [AI Video Assistant (RAG)](https://github.com/yashasvitomar18/AI-Video-Assistant-With-RAG)
+<a href="https://github.com/yashasvitomar18/AI-Video-Assistant-With-RAG"><img src="https://opengraph.githubassets.com/1/yashasvitomar18/AI-Video-Assistant-With-RAG" width="100%" alt="AI Video Assistant (RAG)"/></a>
+
 AI assistant that transcribes YouTube videos or uploaded audio/video and lets you chat with the content using Whisper, LangChain, Mistral AI, and ChromaDB.
 
 `Streamlit` `LangChain` `Mistral AI` `ChromaDB` `Whisper`
@@ -129,28 +151,12 @@ AI assistant that transcribes YouTube videos or uploaded audio/video and lets yo
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [Mental Health Predictor](https://yashasvitomar18.github.io/Mindora-AI/)
-ML-powered web application that predicts mental health risk using a trained model and an interactive prediction interface.
+### 🌿 [Mindora AI](https://yashasvitomar18.github.io/Mindora-AI/)
+<a href="https://github.com/yashasvitomar18/Mindora-AI"><img src="https://opengraph.githubassets.com/1/yashasvitomar18/Mindora-AI" width="100%" alt="Mindora AI"/></a>
+
+AI-powered mental wellness and productivity platform with an interactive prediction interface.
 
 `Python` `Scikit-Learn` `Streamlit`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ [Fraud Detection Predictor](https://frauddetectionpredictor-huxtxgrnpxfjbjyybqhuu2.streamlit.app/)
-Machine learning system that detects fraudulent financial transactions using a trained classification model with an interactive web interface.
-
-`Python` `Scikit-Learn` `Streamlit`
-
-</td>
-<td width="50%" valign="top">
-
-### ❤️ [Heart Disease Risk Predictor](https://heart-disease-risk-predictorgit-gh7rwybjhsrcodifjeysru.streamlit.app/)
-Machine learning application that predicts heart disease risk from patient health parameters with a Streamlit dashboard.
-
-`Python` `Pandas` `Scikit-Learn` `Streamlit`
 
 </td>
 </tr>
@@ -182,11 +188,4 @@ Machine learning application that predicts heart disease risk from patient healt
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,100:2CB67D&height=2&width=100%"/>
-
-<div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=100&section=footer"/>
-
-
-</div>
