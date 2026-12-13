@@ -2,14 +2,25 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=Hi,%20I'm&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Yashasvi%20Tomar&descAlignY=52&descSize=28" width="100%"/>
 
-<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=yashasvi&top=longHairStraight&hairColor=2c1b18&clothing=hoodie&clothesColor=7F5AF0&eyes=happy&mouth=smile&accessoriesProbability=0&facialHairProbability=0" width="150" alt="Avatar"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,js,react,nextjs,tailwind,nodejs,fastapi,tensorflow,pytorch,sklearn,docker,git,postgres&theme=dark&perline=14" alt="Tech stack"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=2000&color=7F5AF0&center=true&vCenter=true&width=900&lines=Hi,+I'm+Yashasvi+Tomar,+Electronics+Engineering+Student" alt="Typing SVG" />
 <p>
 Building AI-powered and full-stack products, with a growing footprint in open source and applied machine learning.
 </p>
+
+<a href="mailto:yt.yashasvii@gmail.com">
+  <img src="https://img.shields.io/badge/yt.yashasvii%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/yashasvitomar">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/yashasvitomar18">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=yashasvitomar18&label=Profile%20views&color=7F5AF0&style=flat" alt="Profile views"/>
 
 </div>
 
