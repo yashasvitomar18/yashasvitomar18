@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=Hi,%20I'm&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Yashasvi%20Tomar&descAlignY=52&descSize=28" width="100%"/>
 
-<img src="./assets/coder-avatar.svg" width="240" alt="Developer coding on a laptop" />
+<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=yashasvi&top=longHairStraight&hairColor=2c1b18&clothing=hoodie&clothesColor=7F5AF0&eyes=happy&mouth=smile&accessoriesProbability=0&facialHairProbability=0" width="150" alt="Avatar"/>
 
 <br/>
 
@@ -10,16 +10,6 @@
 <p>
 Building AI-powered and full-stack products, with a growing footprint in open source and applied machine learning.
 </p>
-
-<a href="mailto:yt.yashasvii@gmail.com">
-  <img src="https://img.shields.io/badge/yt.yashasvii%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/yashasvitomar">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/yashasvitomar18">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-</a>
 
 </div>
 
@@ -120,8 +110,6 @@ Building AI-powered and full-stack products, with a growing footprint in open so
 <td width="50%" valign="top">
 
 ### 📉 [Telecom Customer Churn Prediction](https://github.com/yashasvitomar18/Tele-Customer-Churn_Prediction)
-<a href="https://github.com/yashasvitomar18/Tele-Customer-Churn_Prediction"><img src="https://opengraph.githubassets.com/1/yashasvitomar18/Tele-Customer-Churn_Prediction" width="100%" alt="Telecom Customer Churn Prediction"/></a>
-
 Machine learning project that predicts which telecom customers are likely to churn, so retention can be targeted early.
 
 `Python` `Pandas` `Scikit-Learn`
@@ -130,8 +118,6 @@ Machine learning project that predicts which telecom customers are likely to chu
 <td width="50%" valign="top">
 
 ### 🧠 [NeuroSense](https://github.com/yashasvitomar18/NeuroSense)
-<a href="https://github.com/yashasvitomar18/NeuroSense"><img src="https://opengraph.githubassets.com/1/yashasvitomar18/NeuroSense" width="100%" alt="NeuroSense"/></a>
-
 NeuroSense project. Short description goes here.
 
 `Python` `Machine Learning`
@@ -142,8 +128,6 @@ NeuroSense project. Short description goes here.
 <td width="50%" valign="top">
 
 ### 🎥 [AI Video Assistant (RAG)](https://github.com/yashasvitomar18/AI-Video-Assistant-With-RAG)
-<a href="https://github.com/yashasvitomar18/AI-Video-Assistant-With-RAG"><img src="https://opengraph.githubassets.com/1/yashasvitomar18/AI-Video-Assistant-With-RAG" width="100%" alt="AI Video Assistant (RAG)"/></a>
-
 AI assistant that transcribes YouTube videos or uploaded audio/video and lets you chat with the content using Whisper, LangChain, Mistral AI, and ChromaDB.
 
 `Streamlit` `LangChain` `Mistral AI` `ChromaDB` `Whisper`
@@ -152,8 +136,6 @@ AI assistant that transcribes YouTube videos or uploaded audio/video and lets yo
 <td width="50%" valign="top">
 
 ### 🌿 [Mindora AI](https://yashasvitomar18.github.io/Mindora-AI/)
-<a href="https://github.com/yashasvitomar18/Mindora-AI"><img src="https://opengraph.githubassets.com/1/yashasvitomar18/Mindora-AI" width="100%" alt="Mindora AI"/></a>
-
 AI-powered mental wellness and productivity platform with an interactive prediction interface.
 
 `Python` `Scikit-Learn` `Streamlit`
