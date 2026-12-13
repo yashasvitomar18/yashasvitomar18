@@ -107,10 +107,10 @@ Building AI-powered and full-stack products, with a growing footprint in open so
 <div align="center">
 
 <img src="https://github-readme-stats.shion.dev/api?username=yashasvitomar18&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F5AF0&icon_color=2CB67D&text_color=c9d1d9" width="49%"/>
-<img src="https://streak-stats.demolab.com/?user=yashasvitomar18&theme=tokyonight&hide_border=true&background=0D1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=7F5AF0" width="49%"/>
+<img src="https://github-readme-streak-stats.demolab.com/?user=yashasvitomar18&theme=tokyonight&hide_border=true&background=0D1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=7F5AF0" width="49%"/>
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yashasvitomar18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=c9d1d9" width="49%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashasvitomar18&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=7F5AF0&line=2CB67D&point=ffffff" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashasvitomar18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=c9d1d9" width="49%"/>
+<img src="https://ghchart.rshah.org/7F5AF0/yashasvitomar18" width="98%" alt="Contribution graph"/>
 
 </div>
 
